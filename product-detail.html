@@ -1,0 +1,580 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1440" />
+  <title>Brand – Product Detail</title>
+  <link rel="stylesheet" href="product-detail.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- TOPBAR  -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <nav class="topbar__nav" aria-label="Top navigation">
+        <button class="topbar__allcat">
+          <svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true">
+            <rect y="0" width="16" height="2" rx="1" fill="currentColor" />
+            <rect y="5" width="16" height="2" rx="1" fill="currentColor" />
+            <rect y="10" width="16" height="2" rx="1" fill="currentColor" />
+          </svg>
+          All category
+        </button>
+        <a href="index.html">Hot offers</a>
+        <a href="index.html">Gift boxes</a>
+        <a href="index.htmll">Projects</a>
+        <a href="index.html">Menu item</a>
+        <a href="#" class="topbar__dropdown">Help
+          <svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </a>
+      </nav>
+      <div class="topbar__right">
+        <a href="#" class="topbar__lang">English, USD
+          <svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </a>
+        <span class="topbar__sep">|</span>
+        <a href="#" class="topbar__ship">Ship to
+          <img src="assets/flags/germany.PNG" alt="Flag" class="topbar__flag" />
+          <svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER -->
+  <header class="header" role="banner">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo" aria-label="Brand Home">
+        <img src="assets/logo/logo-colored.svg" alt="Brand" width="100" height="30" />
+      </a>
+      <form class="header__search" role="search" aria-label="Product search">
+        <input type="search" class="header__search-input" placeholder="Search" aria-label="Search products" />
+        <div class="header__search-cat" id="searchCatTrigger">
+          <span id="searchCatLabel">All category</span>
+          <svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+          <div class="header__search-cat-dropdown" id="searchCatDropdown">
+            <div class="cat-option" data-value="All category">All category</div>
+            <div class="cat-option" data-value="Electronics">Electronics</div>
+            <div class="cat-option" data-value="Clothing">Clothing</div>
+            <div class="cat-option" data-value="Home &amp; Garden">Home &amp; Garden</div>
+            <div class="cat-option" data-value="Sports">Sports</div>
+          </div>
+        </div>
+        <button type="submit" class="header__search-btn" aria-label="Search">Search</button>
+      </form>
+      <nav class="header__actions" aria-label="User actions">
+        <a href="#" class="header__action-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.5" />
+            <path d="M4 20c0-4 3.582-7 8-7s8 3 8 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+          <span>Profile</span>
+        </a>
+        <a href="#" class="header__action-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Message</span>
+        </a>
+        <a href="cart.html" class="header__action-item">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path
+              d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Orders</span>
+        </a>
+        <a href="cart.html" class="header__action-item header__action-cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round" />
+            <line x1="3" y1="6" x2="21" y2="6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+            <path d="M16 10a4 4 0 01-8 0" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+          <span>My cart</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+    <div class="container">
+
+      <!-- Breadcrumb -->
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html" class="breadcrumb__item">Home</a>
+        <span class="breadcrumb__sep">›</span>
+        <a href="products.html" class="breadcrumb__item">Clothings</a>
+        <span class="breadcrumb__sep">›</span>
+        <a href="products.html" class="breadcrumb__item">Men's wear</a>
+        <span class="breadcrumb__sep">›</span>
+        <span class="breadcrumb__current">Summer clothing</span>
+      </nav>
+
+      <!-- PRODUCT SECTION -->
+      <section class="product-section" aria-label="Product details">
+        <div class="product-section__inner">
+
+          <!-- Gallery -->
+          <div class="product-gallery">
+            <div class="product-gallery__main">
+              <img src="assets/products/cloth/shirtBlue.jpg"
+                alt="Mens Long Sleeve T-shirt Cotton Base Layer Slim Muscle" class="product-gallery__main-img"
+                id="mainImage" />
+            </div>
+            <div class="product-gallery__thumbs" role="listbox" aria-label="Product images">
+              <button class="product-gallery__thumb product-gallery__thumb--active"
+                data-src="assets/products/cloth/1.PNG" aria-label="View image 1" role="option" aria-selected="true">
+                <img src="assets/products/cloth/1.PNG" alt="Thumbnail 1" />
+              </button>
+              <button class="product-gallery__thumb" data-src="assets/images/cloth/2.jpg" aria-label="View image 2"
+                role="option" aria-selected="false">
+                <img src="assets/products/cloth/2.PNG" alt="Thumbnail 2" />
+              </button>
+              <button class="product-gallery__thumb" data-src="assets/images/cloth/3.jpg" aria-label="View image 3"
+                role="option" aria-selected="false">
+                <img src="assets/products/cloth/3.PNG" alt="Thumbnail 3" />
+              </button>
+              <button class="product-gallery__thumb" data-src="assets/images/cloth/4.jpg" aria-label="View image 4"
+                role="option" aria-selected="false">
+                <img src="assets/products/cloth/4.PNG" alt="Thumbnail 4" />
+              </button>
+              <button class="product-gallery__thumb" data-src="assets/images/cloth/5.jpg" aria-label="View image 5"
+                role="option" aria-selected="false">
+                <img src="assets/products/cloth/5.PNG" alt="Thumbnail 5" />
+              </button>
+              <!-- <button class="product-gallery__thumb" data-src="assets/images/cloth/6.jpg" aria-label="View image 6"
+                role="option" aria-selected="false">
+                <img src="assets/products/cloth/1.PNG" alt="Thumbnail 6" />
+              </button> -->
+            </div>
+          </div>
+
+          <!-- Product Info -->
+          <div class="product-info">
+            <div class="product-info__status">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M22 11.08V12a10 10 0 11-5.93-9.14" stroke="#00b517" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+                <polyline points="22 4 12 14.01 9 11.01" stroke="#00b517" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+              <span class="product-info__status-text">In stock</span>
+            </div>
+
+            <h1 class="product-info__title" id="productTitle">Mens Long Sleeve T-shirt Cotton Base Layer Slim Muscle
+            </h1>
+
+            <div class="product-info__meta">
+              <div class="product-info__rating" aria-label="Rating: 9.3">
+                <span class="product-info__stars">★★★★★</span>
+                <span class="product-info__score">9.3</span>
+              </div>
+              <div class="product-info__meta-sep">|</div>
+              <a href="#reviews" class="product-info__reviews">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                  <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" stroke="currentColor"
+                    stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+                32 reviews
+              </a>
+              <div class="product-info__meta-sep">|</div>
+              <span class="product-info__sold">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                  <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" stroke="currentColor" stroke-width="1.5"
+                    stroke-linecap="round" stroke-linejoin="round" />
+                  <line x1="3" y1="6" x2="21" y2="6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+                </svg>
+                154 sold
+              </span>
+            </div>
+
+            <!-- Pricing Tiers -->
+            <div class="product-info__pricing" aria-label="Pricing tiers">
+              <div class="price-tier price-tier--active">
+                <span class="price-tier__price">$98.00</span>
+                <span class="price-tier__range">50-100 pcs</span>
+              </div>
+              <div class="price-tier">
+                <span class="price-tier__price">$90.00</span>
+                <span class="price-tier__range">100-700 pcs</span>
+              </div>
+              <div class="price-tier">
+                <span class="price-tier__price">$78.00</span>
+                <span class="price-tier__range">700+ pcs</span>
+              </div>
+            </div>
+
+            <!-- Specs Table -->
+            <table class="product-specs" aria-label="Product specifications">
+              <tbody>
+                <tr class="product-specs__row">
+                  <td class="product-specs__label">Price:</td>
+                  <td class="product-specs__value">Negotiable</td>
+                </tr>
+                <tr class="product-specs__row">
+                  <td class="product-specs__label">Type:</td>
+                  <td class="product-specs__value">Classic shoes</td>
+                </tr>
+                <tr class="product-specs__row">
+                  <td class="product-specs__label">Material:</td>
+                  <td class="product-specs__value">Plastic material</td>
+                </tr>
+                <tr class="product-specs__row">
+                  <td class="product-specs__label">Design:</td>
+                  <td class="product-specs__value">Modern nice</td>
+                </tr>
+                <tr class="product-specs__row">
+                  <td class="product-specs__label">Customization:</td>
+                  <td class="product-specs__value">Customized logo and design custom packages</td>
+                </tr>
+                <tr class="product-specs__row">
+                  <td class="product-specs__label">Protection:</td>
+                  <td class="product-specs__value">Refund Policy</td>
+                </tr>
+                <tr class="product-specs__row">
+                  <td class="product-specs__label">Warranty:</td>
+                  <td class="product-specs__value">2 years full warranty</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+
+          <!-- Seller Panel -->
+          <aside class="seller-panel" aria-label="Seller information">
+            <div class="seller-panel__header">
+              <div class="seller-panel__avatar" aria-hidden="true">R</div>
+              <div class="seller-panel__info">
+                <p class="seller-panel__label">Supplier</p>
+                <p class="seller-panel__name">Guanjoi Trading LLC</p>
+              </div>
+            </div>
+            <ul class="seller-panel__tags">
+              <li class="seller-panel__tag">
+                <img src="assets/flags/germany.PNG" alt="Germany" class="seller-panel__tag-flag" />
+                <span>Germany, Berlin</span>
+              </li>
+              <li class="seller-panel__tag">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                  <path d="M22 11.08V12a10 10 0 11-5.93-9.14" stroke="#00b517" stroke-width="1.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                  <polyline points="22 4 12 14.01 9 11.01" stroke="#00b517" stroke-width="1.5" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+                <span>Verified Seller</span>
+              </li>
+              <li class="seller-panel__tag">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" />
+                  <path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"
+                    stroke="currentColor" stroke-width="1.5" />
+                </svg>
+                <span>Worldwide shipping</span>
+              </li>
+            </ul>
+            <a href="#" id="sendInquiryBtn" class="btn btn--primary btn--block seller-panel__inquiry">
+              Send inquiry</a>
+
+            <a href="#" class="seller-panel__profile-link">Seller's profile</a>
+            <div class="seller-panel__divider"></div>
+            <button class="seller-panel__save">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path
+                  d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+              </svg>
+              Save for later
+            </button>
+          </aside>
+
+        </div>
+      </section>
+
+      <!--  TABS + YOU MAY LIKE  -->
+      <div class="content-with-sidebar">
+
+        <!-- Tabs Content -->
+        <div class="tabs-area">
+          <div class="tabs" role="tablist" aria-label="Product information tabs">
+            <button class="tabs__tab tabs__tab--active" role="tab" aria-selected="true"
+              aria-controls="panel-description" id="tab-description" data-tab="description">Description</button>
+            <button class="tabs__tab" role="tab" aria-selected="false" aria-controls="panel-reviews" id="tab-reviews"
+              data-tab="reviews">Reviews</button>
+            <button class="tabs__tab" role="tab" aria-selected="false" aria-controls="panel-shipping" id="tab-shipping"
+              data-tab="shipping">Shipping</button>
+            <button class="tabs__tab" role="tab" aria-selected="false" aria-controls="panel-about" id="tab-about"
+              data-tab="about">About seller</button>
+          </div>
+
+          <!-- Description Tab -->
+          <div class="tab-panel tab-panel--active" id="panel-description" role="tabpanel"
+            aria-labelledby="tab-description">
+            <div class="tab-panel__desc">
+              <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et
+                dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip
+                ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu
+                fugiat nulla pariatur. Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+                incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam,</p>
+              <p>Quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure
+                dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.</p>
+            </div>
+
+            <table class="desc-specs" aria-label="Product details table">
+              <tbody>
+                <tr>
+                  <td class="desc-specs__label">Model</td>
+                  <td class="desc-specs__value">#8786867</td>
+                </tr>
+                <tr>
+                  <td class="desc-specs__label">Style</td>
+                  <td class="desc-specs__value">Classic style</td>
+                </tr>
+                <tr>
+                  <td class="desc-specs__label">Certificate</td>
+                  <td class="desc-specs__value">ISO-898921212</td>
+                </tr>
+                <tr>
+                  <td class="desc-specs__label">Size</td>
+                  <td class="desc-specs__value">34mm x 450mm x 19mm</td>
+                </tr>
+                <tr>
+                  <td class="desc-specs__label">Memory</td>
+                  <td class="desc-specs__value">36GB RAM</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <ul class="desc-features" aria-label="Product features">
+              <li class="desc-features__item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                  <polyline points="20 6 9 17 4 12" stroke="#0d6efd" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+                Some great feature name here
+              </li>
+              <li class="desc-features__item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                  <polyline points="20 6 9 17 4 12" stroke="#0d6efd" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+                Lorem ipsum dolor sit amet, consectetur
+              </li>
+              <li class="desc-features__item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                  <polyline points="20 6 9 17 4 12" stroke="#0d6efd" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+                Duis aute irure dolor in reprehenderit
+              </li>
+              <li class="desc-features__item">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+                  <polyline points="20 6 9 17 4 12" stroke="#0d6efd" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+                Some great feature name here
+              </li>
+            </ul>
+          </div>
+
+          <!-- Reviews Tab -->
+          <div class="tab-panel" id="panel-reviews" role="tabpanel" aria-labelledby="tab-reviews">
+            <div class="tab-panel__desc">
+              <p>Customer reviews for this product. This product has 32 verified reviews with an average rating of 9.3
+                out of 10.</p>
+              <p>Customers highlight the quality of materials, accurate sizing, and fast shipping as the main positives.
+              </p>
+            </div>
+          </div>
+
+          <!-- Shipping Tab -->
+          <div class="tab-panel" id="panel-shipping" role="tabpanel" aria-labelledby="tab-shipping">
+            <div class="tab-panel__desc">
+              <p>This product ships worldwide. Standard delivery takes 7–14 business days. Express options are available
+                at checkout.</p>
+              <p>Free shipping on orders over $100 USD. Customs and import duties may apply depending on your country.
+              </p>
+            </div>
+          </div>
+
+          <!-- About Seller Tab -->
+          <div class="tab-panel" id="panel-about" role="tabpanel" aria-labelledby="tab-about">
+            <div class="tab-panel__desc">
+              <p>Guanjoi Trading LLC is a verified supplier based in Germany, Berlin. They have been on the platform
+                since 2018 with a 98% positive rating.</p>
+              <p>Specializing in men's apparel and accessories, they offer worldwide shipping and a full 2-year warranty
+                on all products.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- You May Like Sidebar -->
+        <aside class="may-like" aria-label="You may like">
+          <h3 class="may-like__title">You may like</h3>
+          <ul class="may-like__list" id="mayLikeList"></ul>
+        </aside>
+
+      </div>
+
+      <!-- RELATED PRODUCTS  -->
+      <section class="related-section" aria-label="Related products">
+        <h2 class="related-section__title">Related products</h2>
+        <div class="related-grid" id="relatedGrid"></div>
+      </section>
+
+      <!-- PROMO BANNER  -->
+      <section class="promo-banner" aria-label="Promotional offer">
+        <div class="promo-banner__inner">
+          <div class="promo-banner__text">
+            <h2 class="promo-banner__title">Super discount on more than 100 USD</h2>
+            <p class="promo-banner__sub">Have you ever finally just write dummy info</p>
+          </div>
+          <a href="products.html" class="btn btn--orange">Shop now</a>
+        </div>
+      </section>
+
+    </div><!-- /.container -->
+  </main>
+
+  <!-- NEWSLETTER  -->
+  <section class="newsletter" aria-label="Newsletter signup">
+    <div class="container newsletter__inner">
+      <h2 class="newsletter__title">Subscribe on our newsletter</h2>
+      <p class="newsletter__sub">Get daily news on upcoming offers from many suppliers all over the world</p>
+      <form class="newsletter__form" aria-label="Newsletter subscription">
+        <div class="newsletter__input-wrap">
+          <svg class="newsletter__input-icon" width="16" height="16" viewBox="0 0 24 24" fill="none">
+            <rect x="2" y="4" width="20" height="16" rx="2" stroke="currentColor" stroke-width="1.5" />
+            <path d="M2 7l10 7 10-7" stroke="currentColor" stroke-width="1.5" />
+          </svg>
+          <input type="email" class="newsletter__input" placeholder="Email" aria-label="Email address" />
+        </div>
+        <button type="submit" class="btn btn--primary newsletter__btn">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/logo/logo-white.svg" alt="Brand" width="90" height="28" class="footer__logo" />
+        <p class="footer__brand-desc">Best information about the company goes here but now lorem ipsum is</p>
+        <div class="footer__socials">
+          <a href="#" class="footer__social" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24"
+              fill="currentColor">
+              <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+            </svg></a>
+          <a href="#" class="footer__social" aria-label="Twitter"><svg width="16" height="16" viewBox="0 0 24 24"
+              fill="currentColor">
+              <path
+                d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z" />
+            </svg></a>
+          <a href="#" class="footer__social" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24"
+              fill="currentColor">
+              <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
+              <circle cx="4" cy="4" r="2" />
+            </svg></a>
+          <a href="#" class="footer__social" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24"
+              fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg></a>
+          <a href="#" class="footer__social" aria-label="YouTube"><svg width="16" height="16" viewBox="0 0 24 24"
+              fill="currentColor">
+              <path
+                d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z" />
+              <polygon points="9.75,15.02 15.5,12 9.75,8.98 9.75,15.02" fill="white" />
+            </svg></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__col-title">About</h4>
+        <ul class="footer__links">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Find store</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Blogs</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__col-title">Partnership</h4>
+        <ul class="footer__links">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Find store</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Blogs</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__col-title">Information</h4>
+        <ul class="footer__links">
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Money Refund</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Contact us</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__col-title">For users</h4>
+        <ul class="footer__links">
+          <li><a href="#">Login</a></li>
+          <li><a href="#">Register</a></li>
+          <li><a href="#">Settings</a></li>
+          <li><a href="#">My Orders</a></li>
+        </ul>
+      </div>
+      <div class="footer__col footer__col--apps">
+        <h4 class="footer__col-title">Get app</h4>
+        <a href="#" class="app-badge"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" />
+          </svg><span><small>Download on the</small><strong>App Store</strong></span></a>
+        <a href="#" class="app-badge"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M3.18 23.76c.3.17.64.24.99.18l12.64-7.3-2.75-2.75-10.88 9.87zm-1.13-1.04V1.28a1.26 1.26 0 01.57-1.06L13.95 12 2.62 23.78a1.24 1.24 0 01-.57-.06zm16.58-8.64l-2.42-2.42L18.64 12l-1.46-.84-2.42 2.42 2.75 2.75 2.12-1.25zM3.57.56l10.88 9.87L17.2 7.68 4.56.38C4.21.12 3.87.09 3.57.56z" />
+          </svg><span><small>Get it on</small><strong>Google Play</strong></span></a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p class="footer__copy">© 2023 Ecommerce.</p>
+        <div class="footer__lang">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" />
+            <path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"
+              stroke="currentColor" stroke-width="1.5" />
+          </svg>
+          <span>English</span>
+          <svg width="10" height="6" viewBox="0 0 10 6" fill="none">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="product-detail.js"></script>
+</body>
+
+</html>

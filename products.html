@@ -1,0 +1,517 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1440" />
+  <title>Brand – Products</title>
+  <link rel="stylesheet" href="products.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- TOPBAR  -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <nav class="topbar__nav" aria-label="Top navigation">
+        <button class="topbar__allcat" aria-label="All categories">
+          <svg width="16" height="12" viewBox="0 0 16 12" fill="none" aria-hidden="true">
+            <rect y="0" width="16" height="2" rx="1" fill="currentColor" />
+            <rect y="5" width="16" height="2" rx="1" fill="currentColor" />
+            <rect y="10" width="16" height="2" rx="1" fill="currentColor" />
+          </svg>
+          All category
+        </button>
+        <a href="index.html">Hot offers</a>
+        <a href="index.html">Gift boxes</a>
+        <a href="index.html">Projects</a>
+        <a href="index.html">Menu item</a>
+        <a href="#" class="topbar__dropdown">Help
+          <svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </a>
+      </nav>
+      <div class="topbar__right">
+        <a href="#" class="topbar__lang">English, USD
+          <svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </a>
+        <span class="topbar__sep">|</span>
+        <a href="#" class="topbar__ship">Ship to
+          <img src="assets/flags/germany.PNG" alt="Flag" class="topbar__flag" />
+          <svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- HEADER  -->
+  <header class="header" role="banner">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo" aria-label="Brand Home">
+        <img src="assets/logo/logo-colored.svg" alt="Brand" width="100" height="30" />
+      </a>
+      <form class="header__search" role="search" aria-label="Product search">
+        <input type="search" class="header__search-input" placeholder="Search" aria-label="Search products" />
+        <div class="header__search-cat" id="searchCatTrigger">
+          <span id="searchCatLabel">All category</span>
+          <svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+          <div class="header__search-cat-dropdown" id="searchCatDropdown">
+            <div class="cat-option" data-value="All category">All category</div>
+            <div class="cat-option" data-value="Electronics">Electronics</div>
+            <div class="cat-option" data-value="Clothing">Clothing</div>
+            <div class="cat-option" data-value="Home &amp; Garden">Home &amp; Garden</div>
+            <div class="cat-option" data-value="Sports">Sports</div>
+            <div class="cat-option" data-value="Automotive">Automotive</div>
+          </div>
+        </div>
+        <button type="submit" class="header__search-btn" aria-label="Search">Search</button>
+      </form>
+      <nav class="header__actions" aria-label="User actions">
+        <a href="#" class="header__action-item" aria-label="Profile">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.5" />
+            <path d="M4 20c0-4 3.582-7 8-7s8 3 8 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+          <span>Profile</span>
+        </a>
+        <a href="#" class="header__action-item" aria-label="Messages">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Message</span>
+        </a>
+        <a href="cart.html" class="header__action-item" aria-label="Orders">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path
+              d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Orders</span>
+        </a>
+        <a href="cart.html" class="header__action-item header__action-cart" aria-label="My cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round" />
+            <line x1="3" y1="6" x2="21" y2="6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+            <path d="M16 10a4 4 0 01-8 0" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+          <span>My cart</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main class="main-layout">
+    <div class="container main-layout__inner">
+
+      <!-- Breadcrumb -->
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html" class="breadcrumb__item">Home</a>
+        <span class="breadcrumb__sep">›</span>
+        <a href="products.css" class="breadcrumb__item">Clothings</a>
+        <span class="breadcrumb__sep">›</span>
+        <a href="products.css" class="breadcrumb__item">Men's wear</a>
+        <span class="breadcrumb__sep">›</span>
+        <span class="breadcrumb__current">Summer clothing</span>
+      </nav>
+
+      <div class="layout-body">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar" aria-label="Filters">
+
+          <!-- Category -->
+          <div class="sidebar__section" id="filterCategory">
+            <div class="sidebar__section-header" data-toggle="filterCategoryBody">
+              <h3 class="sidebar__section-title">Category</h3>
+              <svg class="sidebar__chevron sidebar__chevron--up" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 7L6 2L11 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="sidebar__section-body" id="filterCategoryBody">
+              <ul class="sidebar__cat-list">
+                <li><a href="#" class="sidebar__cat-link" data-cat="Mobile accessory">Mobile accessory</a></li>
+                <li><a href="#" class="sidebar__cat-link" data-cat="Electronics">Electronics</a></li>
+                <li><a href="#" class="sidebar__cat-link" data-cat="Smartphones">Smartphones</a></li>
+                <li><a href="#" class="sidebar__cat-link" data-cat="Modern tech">Modern tech</a></li>
+              </ul>
+              <button class="sidebar__see-all" data-target="filterCategoryBody">See all</button>
+            </div>
+          </div>
+
+          <!-- Brands -->
+          <div class="sidebar__section" id="filterBrands">
+            <div class="sidebar__section-header" data-toggle="filterBrandsBody">
+              <h3 class="sidebar__section-title">Brands</h3>
+              <svg class="sidebar__chevron sidebar__chevron--up" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 7L6 2L11 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="sidebar__section-body" id="filterBrandsBody">
+              <label class="sidebar__checkbox-label"><input type="checkbox" class="sidebar__checkbox" value="Samsung"
+                  data-filter="brand" /><span>Samsung</span></label>
+              <label class="sidebar__checkbox-label"><input type="checkbox" class="sidebar__checkbox" value="Apple"
+                  data-filter="brand" /><span>Apple</span></label>
+              <label class="sidebar__checkbox-label"><input type="checkbox" class="sidebar__checkbox" value="Huawei"
+                  data-filter="brand" /><span>Huawei</span></label>
+              <label class="sidebar__checkbox-label"><input type="checkbox" class="sidebar__checkbox" value="Pocco"
+                  data-filter="brand" /><span>Pocco</span></label>
+              <label class="sidebar__checkbox-label"><input type="checkbox" class="sidebar__checkbox" value="Lenovo"
+                  data-filter="brand" /><span>Lenovo</span></label>
+              <button class="sidebar__see-all">See all</button>
+            </div>
+          </div>
+
+          <!-- Features -->
+          <div class="sidebar__section" id="filterFeatures">
+            <div class="sidebar__section-header" data-toggle="filterFeaturesBody">
+              <h3 class="sidebar__section-title">Features</h3>
+              <svg class="sidebar__chevron sidebar__chevron--up" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 7L6 2L11 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="sidebar__section-body" id="filterFeaturesBody">
+              <label class="sidebar__checkbox-label"><input type="checkbox" class="sidebar__checkbox" value="Metallic"
+                  data-filter="feature" /><span>Metallic</span></label>
+              <label class="sidebar__checkbox-label"><input type="checkbox" class="sidebar__checkbox"
+                  value="Plastic cover" data-filter="feature" /><span>Plastic cover</span></label>
+              <label class="sidebar__checkbox-label"><input type="checkbox" class="sidebar__checkbox" value="8GB Ram"
+                  data-filter="feature" /><span>8GB Ram</span></label>
+              <label class="sidebar__checkbox-label"><input type="checkbox" class="sidebar__checkbox"
+                  value="Super power" data-filter="feature" /><span>Super power</span></label>
+              <label class="sidebar__checkbox-label"><input type="checkbox" class="sidebar__checkbox"
+                  value="Large Memory" data-filter="feature" /><span>Large Memory</span></label>
+              <button class="sidebar__see-all">See all</button>
+            </div>
+          </div>
+
+          <!-- Price range -->
+          <div class="sidebar__section" id="filterPrice">
+            <div class="sidebar__section-header" data-toggle="filterPriceBody">
+              <h3 class="sidebar__section-title">Price range</h3>
+              <svg class="sidebar__chevron sidebar__chevron--up" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 7L6 2L11 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="sidebar__section-body" id="filterPriceBody">
+              <div class="price-range">
+                <div class="price-range__slider-wrap">
+                  <div class="price-range__track">
+                    <div class="price-range__fill" id="priceRangeFill"></div>
+                    <input type="range" class="price-range__input price-range__input--min" id="priceMin" min="0"
+                      max="999999" value="0" aria-label="Minimum price" />
+                    <input type="range" class="price-range__input price-range__input--max" id="priceMax" min="0"
+                      max="999999" value="999999" aria-label="Maximum price" />
+                  </div>
+                </div>
+                <div class="price-range__inputs">
+                  <div class="price-range__field">
+                    <label for="priceMinInput" class="price-range__label">Min</label>
+                    <input type="number" id="priceMinInput" class="price-range__num" value="0" min="0" />
+                  </div>
+                  <div class="price-range__field">
+                    <label for="priceMaxInput" class="price-range__label">Max</label>
+                    <input type="number" id="priceMaxInput" class="price-range__num" value="999999" min="0" />
+                  </div>
+                </div>
+                <button class="btn btn--primary btn--block price-range__apply" id="applyPrice">Apply</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Condition -->
+          <div class="sidebar__section" id="filterCondition">
+            <div class="sidebar__section-header" data-toggle="filterConditionBody">
+              <h3 class="sidebar__section-title">Condition</h3>
+              <svg class="sidebar__chevron sidebar__chevron--up" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 7L6 2L11 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="sidebar__section-body" id="filterConditionBody">
+              <label class="sidebar__radio-label"><input type="radio" class="sidebar__radio" name="condition"
+                  value="any" data-filter="condition" checked /><span>Any</span></label>
+              <label class="sidebar__radio-label"><input type="radio" class="sidebar__radio" name="condition"
+                  value="Refurbished" data-filter="condition" /><span>Refurbished</span></label>
+              <label class="sidebar__radio-label"><input type="radio" class="sidebar__radio" name="condition"
+                  value="Brand new" data-filter="condition" /><span>Brand new</span></label>
+              <label class="sidebar__radio-label"><input type="radio" class="sidebar__radio" name="condition"
+                  value="Old items" data-filter="condition" /><span>Old items</span></label>
+            </div>
+          </div>
+
+          <!-- Ratings -->
+          <div class="sidebar__section" id="filterRatings">
+            <div class="sidebar__section-header" data-toggle="filterRatingsBody">
+              <h3 class="sidebar__section-title">Ratings</h3>
+              <svg class="sidebar__chevron sidebar__chevron--up" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 7L6 2L11 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="sidebar__section-body" id="filterRatingsBody">
+              <label class="sidebar__checkbox-label">
+                <input type="checkbox" class="sidebar__checkbox" value="5" data-filter="rating" />
+                <span class="stars stars--5"></span>
+              </label>
+              <label class="sidebar__checkbox-label">
+                <input type="checkbox" class="sidebar__checkbox" value="4" data-filter="rating" />
+                <span class="stars stars--4"></span>
+              </label>
+              <label class="sidebar__checkbox-label">
+                <input type="checkbox" class="sidebar__checkbox" value="3" data-filter="rating" />
+                <span class="stars stars--3"></span>
+              </label>
+              <label class="sidebar__checkbox-label">
+                <input type="checkbox" class="sidebar__checkbox" value="2" data-filter="rating" />
+                <span class="stars stars--2"></span>
+              </label>
+            </div>
+          </div>
+
+          <!-- Manufacturer -->
+          <div class="sidebar__section" id="filterManufacturer">
+            <div class="sidebar__section-header" data-toggle="filterManufacturerBody">
+              <h3 class="sidebar__section-title">Manufacturer</h3>
+              <svg class="sidebar__chevron" width="12" height="8" viewBox="0 0 12 8" fill="none">
+                <path d="M1 1L6 6L11 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+            </div>
+            <div class="sidebar__section-body sidebar__section-body--hidden" id="filterManufacturerBody">
+              <label class="sidebar__checkbox-label"><input type="checkbox" class="sidebar__checkbox" value="Apple"
+                  data-filter="manufacturer" /><span>Apple Inc.</span></label>
+              <label class="sidebar__checkbox-label"><input type="checkbox" class="sidebar__checkbox" value="Samsung"
+                  data-filter="manufacturer" /><span>Samsung Electronics</span></label>
+              <label class="sidebar__checkbox-label"><input type="checkbox" class="sidebar__checkbox" value="Sony"
+                  data-filter="manufacturer" /><span>Sony Corporation</span></label>
+            </div>
+          </div>
+
+        </aside>
+
+        <!-- PRODUCT AREA  -->
+        <div class="product-area">
+
+          <!-- Toolbar -->
+          <div class="toolbar">
+            <p class="toolbar__count">
+              <span id="resultCount">12,911</span> items in <strong>Mobile accessory</strong>
+            </p>
+            <div class="toolbar__controls">
+              <label class="toolbar__verified">
+                <input type="checkbox" id="verifiedOnly" class="toolbar__verified-check" />
+                <span>Verified only</span>
+              </label>
+              <div class="toolbar__sort">
+                <select class="toolbar__sort-select" id="sortSelect" aria-label="Sort products">
+                  <option value="featured">Featured</option>
+                  <option value="price-asc">Price: Low to High</option>
+                  <option value="price-desc">Price: High to Low</option>
+                  <option value="rating">Best Rating</option>
+                  <option value="name-asc">Name: A–Z</option>
+                </select>
+              </div>
+              <div class="toolbar__view" role="group" aria-label="View mode">
+                <button class="toolbar__view-btn toolbar__view-btn--active" id="viewGrid" aria-label="Grid view"
+                  title="Grid view">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <rect x="0" y="0" width="7" height="7" rx="1" fill="currentColor" />
+                    <rect x="9" y="0" width="7" height="7" rx="1" fill="currentColor" />
+                    <rect x="0" y="9" width="7" height="7" rx="1" fill="currentColor" />
+                    <rect x="9" y="9" width="7" height="7" rx="1" fill="currentColor" />
+                  </svg>
+                </button>
+                <button class="toolbar__view-btn" id="viewList" aria-label="List view" title="List view">
+                  <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+                    <rect x="0" y="0" width="16" height="4" rx="1" fill="currentColor" />
+                    <rect x="0" y="6" width="16" height="4" rx="1" fill="currentColor" />
+                    <rect x="0" y="12" width="16" height="4" rx="1" fill="currentColor" />
+                  </svg>
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Active Filter Tags -->
+          <div class="active-filters" id="activeFilters" aria-label="Active filters"></div>
+
+          <!-- Product Grid / List -->
+          <div class="products-container" id="productsContainer" aria-live="polite" aria-label="Product results">
+          </div>
+
+          <!-- Pagination -->
+          <div class="pagination" id="pagination" aria-label="Product pages">
+            <div class="pagination__show">
+              <span>Show</span>
+              <select class="pagination__show-select" id="perPageSelect" aria-label="Products per page">
+                <option value="9">9</option>
+                <option value="12" selected>12</option>
+                <option value="24">24</option>
+                <option value="48">48</option>
+              </select>
+            </div>
+            <div class="pagination__pages" id="paginationPages"></div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- NEWSLETTER  -->
+  <section class="newsletter" aria-label="Newsletter signup">
+    <div class="container newsletter__inner">
+      <h2 class="newsletter__title">Subscribe on our newsletter</h2>
+      <p class="newsletter__sub">Get daily news on upcoming offers from many suppliers all over the world</p>
+      <form class="newsletter__form" aria-label="Newsletter subscription">
+        <div class="newsletter__input-wrap">
+          <svg class="newsletter__input-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <rect x="2" y="4" width="20" height="16" rx="2" stroke="currentColor" stroke-width="1.5" />
+            <path d="M2 7l10 7 10-7" stroke="currentColor" stroke-width="1.5" />
+          </svg>
+          <input type="email" class="newsletter__input" placeholder="Email" aria-label="Email address" />
+        </div>
+        <button type="submit" class="btn btn--primary newsletter__btn">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER  -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/logo/logo-white.svg" alt="Brand" width="90" height="28" class="footer__logo" />
+        <p class="footer__brand-desc">Best information about the company goes here but now lorem ipsum is</p>
+        <div class="footer__socials">
+          <a href="#" class="footer__social" aria-label="Facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+            </svg>
+          </a>
+          <a href="#" class="footer__social" aria-label="Twitter">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z" />
+            </svg>
+          </a>
+          <a href="#" class="footer__social" aria-label="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+          </a>
+          <a href="#" class="footer__social" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg>
+          </a>
+          <a href="#" class="footer__social" aria-label="YouTube">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z" />
+              <polygon points="9.75,15.02 15.5,12 9.75,8.98 9.75,15.02" fill="white" />
+            </svg>
+          </a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__col-title">About</h4>
+        <ul class="footer__links">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Find store</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Blogs</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__col-title">Partnership</h4>
+        <ul class="footer__links">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Find store</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Blogs</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__col-title">Information</h4>
+        <ul class="footer__links">
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Money Refund</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Contact us</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__col-title">For users</h4>
+        <ul class="footer__links">
+          <li><a href="#">Login</a></li>
+          <li><a href="#">Register</a></li>
+          <li><a href="#">Settings</a></li>
+          <li><a href="#">My Orders</a></li>
+        </ul>
+      </div>
+      <div class="footer__col footer__col--apps">
+        <h4 class="footer__col-title">Get app</h4>
+        <a href="#" class="app-badge" aria-label="Download on the App Store">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" />
+          </svg>
+          <span><small>Download on the</small><strong>App Store</strong></span>
+        </a>
+        <a href="#" class="app-badge" aria-label="Get it on Google Play">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M3.18 23.76c.3.17.64.24.99.18l12.64-7.3-2.75-2.75-10.88 9.87zm-1.13-1.04V1.28a1.26 1.26 0 01.57-1.06L13.95 12 2.62 23.78a1.24 1.24 0 01-.57-.06zm16.58-8.64l-2.42-2.42L18.64 12l-1.46-.84-2.42 2.42 2.75 2.75 2.12-1.25zM3.57.56l10.88 9.87L17.2 7.68 4.56.38C4.21.12 3.87.09 3.57.56z" />
+          </svg>
+          <span><small>Get it on</small><strong>Google Play</strong></span>
+        </a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p class="footer__copy">© 2023 Ecommerce.</p>
+        <div class="footer__lang">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" />
+            <path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"
+              stroke="currentColor" stroke-width="1.5" />
+          </svg>
+          <span>English</span>
+          <svg width="10" height="6" viewBox="0 0 10 6" fill="none">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="products.js"></script>
+</body>
+
+</html>

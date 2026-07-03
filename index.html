@@ -1,0 +1,824 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1440" />
+  <title>Brand – Ecommerce</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+
+<body>
+
+  <!-- TOP BAR-->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <nav class="topbar__nav" aria-label="Top navigation">
+        <a href="#">All category</a>
+        <a href="#">Hot offers</a>
+        <a href="#">Gift boxes</a>
+        <a href="#">Projects</a>
+        <a href="#">Menu item</a>
+        <a href="#" class="topbar__dropdown">Help
+          <svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </a>
+      </nav>
+      <div class="topbar__right">
+        <a href="#" class="topbar__lang">English, USD
+          <svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </a>
+        <span class="topbar__sep">|</span>
+        <a href="#" class="topbar__ship">Ship to
+          <img src="assets/flags/germany.PNG" alt="Flag" class="topbar__flag" />
+          <svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!--  HEADER -->
+  <header class="header" role="banner">
+    <div class="container header__inner">
+      <!-- Logo -->
+      <a href="index.html" class="header__logo" aria-label="Brand Home">
+        <img src="assets/logo/logo-colored.svg" alt="Brand" width="100" height="30" />
+      </a>
+
+      <!-- Search -->
+      <form class="header__search" role="search" aria-label="Product search">
+        <input type="search" class="header__search-input" placeholder="Search" aria-label="Search products" />
+        <div class="header__search-cat">
+          <span>All category</span>
+          <svg width="10" height="6" viewBox="0 0 10 6" fill="none" aria-hidden="true">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </div>
+        <button type="submit" class="header__search-btn" aria-label="Search">Search</button>
+      </form>
+
+      <!-- Actions -->
+      <nav class="header__actions" aria-label="User actions">
+        <a href="#" class="header__action-item" aria-label="Profile">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.5" />
+            <path d="M4 20c0-4 3.582-7 8-7s8 3 8 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+          <span>Profile</span>
+        </a>
+        <a href="#" class="header__action-item" aria-label="Messages">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Message</span>
+        </a>
+        <a href="cart.html" class="header__action-item" aria-label="Orders">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path
+              d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Orders</span>
+        </a>
+        <a href="cart.html" class="header__action-item header__action-cart" aria-label="My cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round" />
+            <line x1="3" y1="6" x2="21" y2="6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+            <path d="M16 10a4 4 0 01-8 0" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+          <span>My cart</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section class="hero" aria-label="Hero">
+    <div class="container hero__inner">
+
+      <!-- Sidebar Categories -->
+      <aside class="hero__sidebar" aria-label="Category navigation">
+        <nav>
+          <ul class="hero__cat-list">
+            <li class="hero__cat-item hero__cat-item--active"><a href="products.html">Automobiles</a></li>
+            <li class="hero__cat-item"><a href="products.html">Clothes and wear</a></li>
+            <li class="hero__cat-item"><a href="products.html">Home interiors</a></li>
+            <li class="hero__cat-item"><a href="products.html">Computer and tech</a></li>
+            <li class="hero__cat-item"><a href="products.html">Tools, equipments</a></li>
+            <li class="hero__cat-item"><a href="products.html">Sports and outdoor</a></li>
+            <li class="hero__cat-item"><a href="products.html">Animal and pets</a></li>
+            <li class="hero__cat-item"><a href="products.html">Machinery tools</a></li>
+            <li class="hero__cat-item"><a href="products.html">More category</a></li>
+          </ul>
+        </nav>
+      </aside>
+
+      <!-- Hero Banner -->
+      <div class="hero__banner" aria-label="Featured promotion">
+        <div class="hero__banner-text">
+
+          <p class="hero__banner-sub">Latest trending</p>
+          <h1 class="hero__banner-title">Electronic items</h1>
+          <a href="products.html" class="hero__banner-btn">Learn more</a>
+
+        </div>
+
+      </div>
+
+      <!-- Hero Right Panel -->
+      <div class="hero__right">
+        <div class="hero__user-card">
+          <div class="hero__user-avatar">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="8" r="4" stroke="#0d6efd" stroke-width="1.5" />
+              <path d="M4 20c0-4 3.582-7 8-7s8 3 8 7" stroke="#0d6efd" stroke-width="1.5" stroke-linecap="round" />
+            </svg>
+          </div>
+          <div class="hero__user-text">
+            <p class="hero__user-greeting">Hi, user</p>
+            <p class="hero__user-sub">let's get started</p>
+          </div>
+        </div>
+        <div class="hero__user-actions">
+          <a href="#" class="btn btn--primary btn--block">Join now</a>
+          <a href="#" class="btn btn--outline btn--block">Log in</a>
+        </div>
+        <div class="hero__promo hero__promo--orange">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+              fill="currentColor" />
+          </svg>
+          <p>Get US $10 off with a new supplier</p>
+        </div>
+        <div class="hero__promo hero__promo--teal">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M20 12V22H4V12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+            <path d="M22 7H2v5h20V7z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+            <path d="M12 22V7M12 7H7.5a2.5 2.5 0 010-5C11 2 12 7 12 7zM12 7h4.5a2.5 2.5 0 000-5C13 2 12 7 12 7z"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <p>Send quotes with supplier preferences</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- MAIN CONTENT  -->
+  <main>
+
+    <!--  Deals and Offers  -->
+    <section class="section deals" aria-label="Deals and offers">
+      <div class="container deals__inner">
+        <div class="deals__header">
+          <div>
+            <h2 class="deals__title">Deals and offers</h2>
+            <p class="deals__sub">Hygiene equipments</p>
+          </div>
+          <div class="deals__timer" aria-label="Countdown timer">
+            <div class="deals__timer-unit"><span class="deals__timer-num" id="timer-days">04</span><span
+                class="deals__timer-label">Days</span></div>
+            <div class="deals__timer-unit"><span class="deals__timer-num" id="timer-hours">13</span><span
+                class="deals__timer-label">Hour</span></div>
+            <div class="deals__timer-unit"><span class="deals__timer-num" id="timer-mins">34</span><span
+                class="deals__timer-label">Min</span></div>
+            <div class="deals__timer-unit"><span class="deals__timer-num" id="timer-secs">56</span><span
+                class="deals__timer-label">Sec</span></div>
+          </div>
+        </div>
+        <div class="deals__grid">
+          <a href="product-detail.html?id=8" class="deal-card">
+            <img src="assets/products/tech/smartwatch.jpg" alt="Smart watches" class="deal-card__img" />
+            <p class="deal-card__name">Smart watches</p>
+            <span class="deal-card__badge">-25%</span>
+          </a>
+          <a href="product-detail.html?id=7" class="deal-card">
+            <img src="assets/products/tech/huaweiMatebook.jpg" alt="Laptops" class="deal-card__img" />
+            <p class="deal-card__name">Laptops</p>
+            <span class="deal-card__badge">-15%</span>
+          </a>
+          <a href="product-detail.html?id=4" class="deal-card">
+            <img src="assets/products/tech/iPhoneblue.jpg" alt="Apple iPhone 12 128GB Blue" class="deal-card__img" />
+            <p class="deal-card__name">Apple iPhone 12 128GB Blue</p>
+            <span class="deal-card__badge">-40%</span>
+          </a>
+          <a href="product-detail.html?id=5" class="deal-card">
+            <img src="assets/products/tech/headPhoneB.jpg" alt="Headphones" class="deal-card__img" />
+            <p class="deal-card__name">Headphones</p>
+            <span class="deal-card__badge">-25%</span>
+          </a>
+          <a href="product-detail.html?id=6" class="deal-card">
+            <img src="assets/products/tech/camera.jpg" alt="Canon cameras" class="deal-card__img" />
+            <p class="deal-card__name">Canon cameras</p>
+            <span class="deal-card__badge">-25%</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!--  Home and Outdoor / Consumer Electronics  -->
+    <section class="section categories-grid" aria-label="Product categories">
+      <div class="container categories-grid__inner">
+
+        <!-- Home and outdoor -->
+        <div class="cat-promo cat-promo--warm">
+          <h3 class="cat-promo__title">Home and<br>outdoor</h3>
+          <a href="products.html" class="cat-promo__btn">Source now</a>
+        </div>
+
+        <div class="cat-items">
+          <a href="product-detail.html?id=19" class="cat-item">
+            <img src="assets/products/interior/chair.jpg" alt="Soft chairs" class="cat-item__img" />
+            <div>
+              <p class="cat-item__name">Soft chairs</p>
+              <p class="cat-item__price">From USD 19</p>
+            </div>
+          </a>
+          <a href="product-detail.html?id=18" class="cat-item">
+            <img src="assets/products/interior/couch.jpg" alt="Sofa &amp; chair" class="cat-item__img" />
+            <div>
+              <p class="cat-item__name">Sofa &amp; chair</p>
+              <p class="cat-item__price">From USD 19</p>
+            </div>
+          </a>
+          <a href="product-detail.html?id=10" class="cat-item">
+            <img src="assets/products/interior/kettle.jpg" alt="Electric Kettle" class="cat-item__img" />
+            <div>
+              <p class="cat-item__name">Electric Kettle</p>
+              <p class="cat-item__price">From USD 37.90</p>
+            </div>
+          </a>
+          <a href="product-detail.html?id=23" class="cat-item">
+            <img src="assets/products/interior/lamp.jpg" alt="Table Lamp" class="cat-item__img" />
+            <div>
+              <p class="cat-item__name">Table Lamp</p>
+              <p class="cat-item__price">From USD 62.90</p>
+            </div>
+          </a>
+          <a href="product-detail.html?id=26" class="cat-item">
+            <img src="assets/products/interior/juicer.jpg" alt="Juicer" class="cat-item__img" />
+            <div>
+              <p class="cat-item__name">Juicer</p>
+              <p class="cat-item__price">From USD 279</p>
+            </div>
+          </a>
+          <a href="product-detail.html?id=22" class="cat-item">
+            <img src="assets/products/interior/airBed.jpg" alt="Air Bed" class="cat-item__img" />
+            <div>
+              <p class="cat-item__name">Air Bed</p>
+              <p class="cat-item__price">From USD 84.90</p>
+            </div>
+          </a>
+          <a href="product-detail.html?id=24" class="cat-item">
+            <img src="assets/products/interior/stand.jpg" alt="Home appliance" class="cat-item__img" />
+            <div>
+              <p class="cat-item__name">Home appliance</p>
+              <p class="cat-item__price">From USD 54.90</p>
+            </div>
+          </a>
+          <a href="product-detail.html?id=25" class="cat-item">
+            <img src="assets/products/interior/coffeeMachine.jpg" alt="Coffee maker" class="cat-item__img" />
+            <div>
+              <p class="cat-item__name">Coffee maker</p>
+              <p class="cat-item__price">From USD 10</p>
+            </div>
+          </a>
+        </div>
+
+        <!-- Consumer electronics -->
+        <div class="cat-promo cat-promo--cool">
+          <h3 class="cat-promo__title">Consumer<br>electronics<br>and gadgets</h3>
+          <a href="products.html" class="cat-promo__btn">Source now</a>
+          <!-- <img src="assets/images/tech/6.jpg" alt="Consumer electronics" class="cat-promo__img" /> -->
+        </div>
+
+        <div class="cat-items">
+          <a href="product-detail.html?id=8" class="cat-item">
+            <img src="assets/products/tech/smartwatch.jpg" alt="Smart watches" class="cat-item__img" />
+            <div>
+              <p class="cat-item__name">Smart watches</p>
+              <p class="cat-item__price">From USD 19</p>
+            </div>
+          </a>
+          <a href="product-detail.html?id=6" class="cat-item">
+            <img src="assets/products/tech/camera.jpg" alt="Cameras" class="cat-item__img" />
+            <div>
+              <p class="cat-item__name">Canon EOS</p>
+              <p class="cat-item__price">From USD 419</p>
+            </div>
+          </a>
+          <a href="product-detail.html?id=9" class="cat-item">
+            <img src="assets/products/tech/headPhoneW.jpg" alt="Headphones" class="cat-item__img" />
+            <div>
+              <p class="cat-item__name">Headphones</p>
+              <p class="cat-item__price">From USD 70</p>
+            </div>
+          </a>
+          <a href="product-detail.html?id=1" class="cat-item">
+            <img src="assets/products/tech/iPhonered.jpg" alt="Apple iPhone" class="cat-item__img" />
+            <div>
+              <p class="cat-item__name">Apple iPhone</p>
+              <p class="cat-item__price">From USD 679.00</p>
+            </div>
+          </a>
+          <a href="product-detail.html?id=4" class="cat-item">
+            <img src="assets/products/tech/iPhoneblue.jpg" alt="Apple iPhone 12" class="cat-item__img" />
+            <div>
+              <p class="cat-item__name">Apple iPhone 12</p>
+              <p class="cat-item__price">From USD 679.00</p>
+            </div>
+          </a>
+          <a href="product-detail.html?id=7" class="cat-item">
+            <img src="assets/products/tech/huaweiMatebook.jpg" alt="Laptops &amp; PC" class="cat-item__img" />
+            <div>
+              <p class="cat-item__name">Laptops &amp; PC</p>
+              <p class="cat-item__price">From USD 1149.00</p>
+            </div>
+          </a>
+          <a href="product-detail.html?id=3" class="cat-item">
+            <img src="assets/products/tech/XiaomiPhone.jpg" alt="Smartphones" class="cat-item__img" />
+            <div>
+              <p class="cat-item__name">Smartphones</p>
+              <p class="cat-item__price">From USD 19</p>
+            </div>
+          </a>
+          <a href="product-detail.html?id=10" class="cat-item">
+            <img src="assets/products/interior/kettle.jpg" alt="Electric kettle" class="cat-item__img" />
+            <div>
+              <p class="cat-item__name">Electric kettle</p>
+              <p class="cat-item__price">From USD 240</p>
+            </div>
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!--  Send Quote Banner  -->
+    <section class="quote-banner" aria-label="Send quote to suppliers">
+      <div class="container quote-banner__inner">
+        <div class="quote-banner__left">
+          <h2 class="quote-banner__title">An easy way to send<br>requests to all suppliers</h2>
+          <p class="quote-banner__desc">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor
+            incididunt.</p>
+        </div>
+        <div class="quote-banner__form-wrap">
+          <h3 class="quote-form__title">Send quote to suppliers</h3>
+          <form class="quote-form" aria-label="Quote request form">
+            <div class="quote-form__field">
+              <label for="item-name" class="quote-form__label">What item you need?</label>
+              <input type="text" id="item-name" class="quote-form__input" placeholder="Type item name" />
+            </div>
+            <div class="quote-form__field">
+              <textarea id="item-details" class="quote-form__textarea" placeholder="Type more details" rows="3"
+                aria-label="Item details"></textarea>
+            </div>
+            <div class="quote-form__row">
+              <div class="quote-form__field quote-form__field--qty">
+                <label for="item-qty" class="quote-form__label">Quantity</label>
+                <input type="number" id="item-qty" class="quote-form__input" placeholder="0" />
+              </div>
+              <div class="quote-form__field quote-form__field--unit">
+                <label for="item-unit" class="quote-form__label">&nbsp;</label>
+                <select id="item-unit" class="quote-form__select" aria-label="Unit">
+                  <option>Pcs</option>
+                  <option>Kg</option>
+                  <option>Lbs</option>
+                </select>
+              </div>
+            </div>
+            <button type="submit" class="btn btn--primary">Send inquiry</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!--  Recommended Items  -->
+    <section class="section recommended" aria-label="Recommended items">
+      <div class="container">
+        <h2 class="section__title">Recommended items</h2>
+        <div class="products-grid">
+          <a href="product-detail.html?id=11" class="product-card">
+            <div class="product-card__img-wrap">
+              <img src="assets/products/cloth/shirtBlue.jpg" alt="T-shirts with multiple colors, for men"
+                class="product-card__img" />
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__price">$10.30</p>
+              <p class="product-card__name">T-shirts with multiple colors, for men</p>
+            </div>
+          </a>
+          <a href="product-detail.html?id=14" class="product-card">
+            <div class="product-card__img-wrap">
+              <img src="assets/products/cloth/shorts.jpg" alt="Jeans shorts for men blue color"
+                class="product-card__img" />
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__price">$10.30</p>
+              <p class="product-card__name">Jeans shorts for men blue color</p>
+            </div>
+          </a>
+          <a href="product-detail.html?id=13" class="product-card">
+            <div class="product-card__img-wrap">
+              <img src="assets/products/cloth/jacket.jpg" alt="Brown winter coat medium size"
+                class="product-card__img" />
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__price">$12.50</p>
+              <p class="product-card__name">Brown winter coat medium size</p>
+            </div>
+          </a>
+          <a href="product-detail.html?id=15" class="product-card">
+            <div class="product-card__img-wrap">
+              <img src="assets/products/cloth/bag.jpg" alt="Jeans bag for travel for men" class="product-card__img" />
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__price">$34.00</p>
+              <p class="product-card__name">Jeans bag for travel for men</p>
+            </div>
+          </a>
+          <a href="product-detail.html?id=16" class="product-card">
+            <div class="product-card__img-wrap">
+              <img src="assets/products/cloth/wallet.jpg" alt="Leather wallet" class="product-card__img" />
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__price">$99.00</p>
+              <p class="product-card__name">Leather wallet</p>
+            </div>
+          </a>
+          <a href="product-detail.html?id=6" class="product-card">
+            <div class="product-card__img-wrap">
+              <img src="assets/products/tech/camera.jpg" alt="Canon camera black, 100x zoom"
+                class="product-card__img" />
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__price">$9.99</p>
+              <p class="product-card__name">Canon camera black, 100x zoom</p>
+            </div>
+          </a>
+          <a href="product-detail.html?id=5" class="product-card">
+            <div class="product-card__img-wrap">
+              <img src="assets/products/tech/headPhoneB.jpg" alt="Headset for gaming with mic"
+                class="product-card__img" />
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__price">$8.99</p>
+              <p class="product-card__name">Headset for gaming with mic</p>
+            </div>
+          </a>
+          <a href="product-detail.html?id=8" class="product-card">
+            <div class="product-card__img-wrap">
+              <img src="assets/products/tech/smartwatch.jpg" alt="Smartwatch silver color modern"
+                class="product-card__img" />
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__price">$10.30</p>
+              <p class="product-card__name">Smartwatch silver color modern</p>
+            </div>
+          </a>
+          <a href="product-detail.html?id=16" class="product-card">
+            <div class="product-card__img-wrap">
+              <img src="assets/products/cloth/wallet.jpg" alt="Blue wallet for men leather metalfail"
+                class="product-card__img" />
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__price">$10.30</p>
+              <p class="product-card__name">Blue wallet for men leather metalfail</p>
+            </div>
+          </a>
+          <a href="product-detail.html?id=15" class="product-card">
+            <div class="product-card__img-wrap">
+              <img src="assets/products/cloth/bag.jpg" alt="Jeans bag for travel for men" class="product-card__img" />
+            </div>
+            <div class="product-card__info">
+              <p class="product-card__price">$80.95</p>
+              <p class="product-card__name">Jeans bag for travel for men</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!--  Extra Services  -->
+    <section class="section services" aria-label="Our extra services">
+      <div class="container">
+        <h2 class="section__title">Our extra services</h2>
+        <div class="services__grid">
+          <article class="service-card">
+            <div class="service-card__img-wrap">
+              <img src="assets/banners/backgrounds/services1.png" alt="Source from Industry Hubs"
+                class="service-card__img" />
+              <button class="service-card__icon-btn" aria-label="Search">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                  <circle cx="11" cy="11" r="8" stroke="currentColor" stroke-width="2" />
+                  <path d="M21 21l-4.35-4.35" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </button>
+            </div>
+            <p class="service-card__name">Source from<br>Industry Hubs</p>
+          </article>
+          <article class="service-card">
+            <div class="service-card__img-wrap">
+              <img src="assets/banners/backgrounds/services2.png" alt="Customize Your Products"
+                class="service-card__img" />
+              <button class="service-card__icon-btn" aria-label="Customize">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                  <rect x="3" y="3" width="18" height="18" rx="2" stroke="currentColor" stroke-width="2" />
+                  <path d="M9 9h6M9 12h6M9 15h4" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                </svg>
+              </button>
+            </div>
+            <p class="service-card__name">Customize Your<br>Products</p>
+          </article>
+          <article class="service-card">
+            <div class="service-card__img-wrap">
+              <img src="assets/banners/backgrounds/services3.png" alt="Fast, reliable shipping by ocean or air"
+                class="service-card__img" />
+              <button class="service-card__icon-btn" aria-label="Shipping">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                  <path d="M22 12h-4l-3 9L9 3l-3 9H2" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round" />
+                </svg>
+              </button>
+            </div>
+            <p class="service-card__name">Fast, reliable shipping<br>by ocean or air</p>
+          </article>
+          <article class="service-card">
+            <div class="service-card__img-wrap">
+              <img src="assets/banners/backgrounds/services4.png" alt="Product monitoring and inspection"
+                class="service-card__img" />
+              <button class="service-card__icon-btn" aria-label="Monitoring">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                  <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" />
+                  <path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"
+                    stroke="currentColor" stroke-width="2" />
+                </svg>
+              </button>
+            </div>
+            <p class="service-card__name">Product monitoring<br>and inspection</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Suppliers by Region  -->
+    <section class="section suppliers" aria-label="Suppliers by region">
+      <div class="container">
+        <h2 class="section__title">Suppliers by region</h2>
+        <div class="suppliers__grid">
+          <a href="products.html" class="supplier-item">
+
+            <span class="supplier-item__flag">
+              <img src="assets/flags/uae.PNG" alt="UAE">
+            </span>
+            <div>
+              <p class="supplier-item__country">Arabic Emirates</p>
+              <p class="supplier-item__url">Shopname.ae</p>
+            </div>
+          </a>
+          <a href="products.html" class="supplier-item">
+            <span class="supplier-item__flag">
+              <img src="assets/flags/australia.PNG" alt="AU">
+            </span>
+            <div>
+              <p class="supplier-item__country">Australia</p>
+              <p class="supplier-item__url">Shopname.au</p>
+            </div>
+          </a>
+          <a href="products.html" class="supplier-item">
+            <span class="supplier-item__flag">
+              <img src="assets/flags/usa.PNG" alt="US">
+            </span>
+            <div>
+              <p class="supplier-item__country">United States</p>
+              <p class="supplier-item__url">Shopname.us</p>
+            </div>
+          </a>
+          <a href="products.html" class="supplier-item">
+            <span class="supplier-item__flag">
+              <img src="assets/flags/russia.PNG" alt="RU">
+            </span>
+            <div>
+              <p class="supplier-item__country">Russia</p>
+              <p class="supplier-item__url">Shopname.ru</p>
+            </div>
+          </a>
+          <a href="products.html" class="supplier-item">
+            <span class="supplier-item__flag">
+              <img src="assets/flags/italy.PNG" alt="IT">
+            </span>
+            <div>
+              <p class="supplier-item__country">Italy</p>
+              <p class="supplier-item__url">Shopname.it</p>
+            </div>
+          </a>
+          <a href="products.html" class="supplier-item">
+            <span class="supplier-item__flag">
+              <img src="assets/flags/denmark.PNG" alt="DN">
+            </span>
+            <div>
+              <p class="supplier-item__country">Denmark</p>
+              <p class="supplier-item__url">Denmark.com.dk</p>
+            </div>
+          </a>
+          <a href="products.html" class="supplier-item">
+            <span class="supplier-item__flag">
+              <img src="assets/flags/france.PNG" alt="FR">
+            </span>
+            <div>
+              <p class="supplier-item__country">France</p>
+              <p class="supplier-item__url">Shopname.com.fr</p>
+            </div>
+          </a>
+          <a href="products.html" class="supplier-item">
+            <span class="supplier-item__flag">
+              <img src="assets/flags/uae.PNG" alt="UAE">
+            </span>
+            <div>
+              <p class="supplier-item__country">Arabic Emirates</p>
+              <p class="supplier-item__url">Shopname.ae</p>
+            </div>
+          </a>
+          <a href="products.html" class="supplier-item">
+            <span class="supplier-item__flag">
+              <img src="assets/flags/china.PNG" alt="CN">
+            </span>
+            <div>
+              <p class="supplier-item__country">China</p>
+              <p class="supplier-item__url">Shopname.ae</p>
+            </div>
+          </a>
+          <a href="products.html" class="supplier-item">
+            <span class="supplier-item__flag">
+              <img src="assets/flags/uk.PNG" alt="GB">
+            </span>
+            <div>
+              <p class="supplier-item__country">Great Britain</p>
+              <p class="supplier-item__url">Shopname.co.uk</p>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Newsletter -->
+    <section class="newsletter" aria-label="Newsletter signup">
+      <div class="container newsletter__inner">
+        <h2 class="newsletter__title">Subscribe on our newsletter</h2>
+        <p class="newsletter__sub">Get daily news on upcoming offers from many suppliers all over the world</p>
+        <form class="newsletter__form" aria-label="Newsletter subscription">
+          <div class="newsletter__input-wrap">
+            <svg class="newsletter__input-icon" width="16" height="16" viewBox="0 0 24 24" fill="none"
+              aria-hidden="true">
+              <rect x="2" y="4" width="20" height="16" rx="2" stroke="currentColor" stroke-width="1.5" />
+              <path d="M2 7l10 7 10-7" stroke="currentColor" stroke-width="1.5" />
+            </svg>
+            <input type="email" class="newsletter__input" placeholder="Email" aria-label="Email address" />
+          </div>
+          <button type="submit" class="btn btn--primary newsletter__btn">Subscribe</button>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- FOOTER  -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/logo/logo-colored.svg" alt="Brand" width="90" height="28" class="footer__logo" />
+        <p class="footer__brand-desc">Best information about the company goes here but now lorem ipsum is</p>
+        <div class="footer__socials">
+          <a href="#" class="footer__social" aria-label="Facebook">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+            </svg>
+          </a>
+          <a href="#" class="footer__social" aria-label="Twitter">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z" />
+            </svg>
+          </a>
+          <a href="#" class="footer__social" aria-label="LinkedIn">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
+              <circle cx="4" cy="4" r="2" />
+            </svg>
+          </a>
+          <a href="#" class="footer__social" aria-label="Instagram">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg>
+          </a>
+          <a href="#" class="footer__social" aria-label="YouTube">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+              <path
+                d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z" />
+              <polygon points="9.75,15.02 15.5,12 9.75,8.98 9.75,15.02" fill="white" />
+            </svg>
+          </a>
+        </div>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__col-title">About</h4>
+        <ul class="footer__links">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Find store</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Blogs</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__col-title">Partnership</h4>
+        <ul class="footer__links">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Find store</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Blogs</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__col-title">Information</h4>
+        <ul class="footer__links">
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Money Refund</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Contact us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4 class="footer__col-title">For users</h4>
+        <ul class="footer__links">
+          <li><a href="#">Login</a></li>
+          <li><a href="#">Register</a></li>
+          <li><a href="#">Settings</a></li>
+          <li><a href="#">My Orders</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col footer__col--apps">
+        <h4 class="footer__col-title">Get app</h4>
+        <a href="#" class="app-badge" aria-label="Download on the App Store">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" />
+          </svg>
+          <span><small>Download on the</small><strong>App Store</strong></span>
+        </a>
+        <a href="#" class="app-badge" aria-label="Get it on Google Play">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path
+              d="M3.18 23.76c.3.17.64.24.99.18l12.64-7.3-2.75-2.75-10.88 9.87zm-1.13-1.04V1.28a1.26 1.26 0 01.57-1.06L13.95 12 2.62 23.78a1.24 1.24 0 01-.57-.06zm16.58-8.64l-2.42-2.42L18.64 12l-1.46-.84-2.42 2.42 2.75 2.75 2.12-1.25zM3.57.56l10.88 9.87L17.2 7.68 4.56.38C4.21.12 3.87.09 3.57.56z" />
+          </svg>
+          <span><small>Get it on</small><strong>Google Play</strong></span>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p class="footer__copy">© 2023 Ecommerce.</p>
+        <div class="footer__lang">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" />
+            <path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"
+              stroke="currentColor" stroke-width="1.5" />
+          </svg>
+          <span>English</span>
+          <svg width="10" height="6" viewBox="0 0 10 6" fill="none">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

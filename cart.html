@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1440" />
+  <title>Brand – My Cart</title>
+  <link rel="stylesheet" href="cart.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="icon" href="assets/logo/logo-symbol.svg" type="image/png">
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header class="header" role="banner">
+    <div class="container header__inner">
+      <a href="index.html" class="header__logo" aria-label="Brand Home">
+        <img src="assets/logo/logo-colored.svg" alt="Brand" width="100" height="30" />
+      </a>
+      <nav class="header__actions" aria-label="User actions">
+        <a href="#" class="header__action-item" aria-label="Profile">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="8" r="4" stroke="currentColor" stroke-width="1.5" />
+            <path d="M4 20c0-4 3.582-7 8-7s8 3 8 7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+          <span>Profile</span>
+        </a>
+        <a href="#" class="header__action-item" aria-label="Messages">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Message</span>
+        </a>
+        <a href="#" class="header__action-item" aria-label="Orders">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path
+              d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2"
+              stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <span>Orders</span>
+        </a>
+        <a href="cart.html" class="header__action-item header__action-cart" aria-label="My cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" stroke="currentColor" stroke-width="1.5"
+              stroke-linecap="round" stroke-linejoin="round" />
+            <line x1="3" y1="6" x2="21" y2="6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+            <path d="M16 10a4 4 0 01-8 0" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+          <span>My cart</span>
+        </a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+    <div class="container">
+
+      <!-- Cart heading -->
+      <h1 class="cart-heading" id="cartHeading">My cart (3)</h1>
+
+      <!-- ── Cart layout grid ── -->
+      <div class="cart-layout">
+
+        <!-- ── LEFT: Cart Items ── -->
+        <div class="cart-main">
+          <div class="cart-items" id="cartItems" aria-label="Cart items" aria-live="polite">
+            <!-- Rendered by JS -->
+          </div>
+
+          <!-- Empty cart state -->
+          <div class="cart-empty" id="cartEmpty" hidden>
+            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z" stroke="#c0ccd6" stroke-width="1.5"
+                stroke-linecap="round" stroke-linejoin="round" />
+              <line x1="3" y1="6" x2="21" y2="6" stroke="#c0ccd6" stroke-width="1.5" stroke-linecap="round" />
+              <path d="M16 10a4 4 0 01-8 0" stroke="#c0ccd6" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+            <p class="cart-empty__title">Your cart is empty</p>
+            <a href="products.html" class="btn btn--primary">Continue shopping</a>
+          </div>
+
+          <!-- Cart actions row -->
+          <div class="cart-actions" id="cartActions">
+            <a href="products.html" class="btn btn--primary btn--back">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+                <path d="M19 12H5M12 5l-7 7 7 7" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                  stroke-linejoin="round" />
+              </svg>
+              Back to shop
+            </a>
+            <button class="btn btn--remove-all" id="removeAllBtn">Remove all</button>
+          </div>
+        </div>
+
+        <!-- ── RIGHT: Order Summary ── -->
+        <aside class="cart-summary" aria-label="Order summary">
+          <!-- Coupon -->
+          <div class="coupon-box">
+            <p class="coupon-box__label">Have a coupon?</p>
+            <div class="coupon-box__row">
+              <input type="text" class="coupon-box__input" id="couponInput" placeholder="Add coupon"
+                aria-label="Coupon code" />
+              <button class="btn btn--apply" id="applyCouponBtn">Apply</button>
+            </div>
+            <p class="coupon-box__msg" id="couponMsg" hidden></p>
+          </div>
+
+          <!-- Summary -->
+          <div class="summary-box">
+            <div class="summary-box__row">
+              <span class="summary-box__label">Subtotal:</span>
+              <span class="summary-box__value" id="summarySubtotal">$1403.97</span>
+            </div>
+            <div class="summary-box__row">
+              <span class="summary-box__label">Discount:</span>
+              <span class="summary-box__value summary-box__value--discount" id="summaryDiscount">- $60.00</span>
+            </div>
+            <div class="summary-box__row">
+              <span class="summary-box__label">Tax:</span>
+              <span class="summary-box__value summary-box__value--tax" id="summaryTax">+ $14.00</span>
+            </div>
+            <div class="summary-box__divider"></div>
+            <div class="summary-box__row summary-box__row--total">
+              <span class="summary-box__label summary-box__label--total">Total:</span>
+              <span class="summary-box__value summary-box__value--total" id="summaryTotal">$1357.97</span>
+            </div>
+            <a href="checkout.html" class="btn btn--checkout" id="checkoutBtn">Checkout</a>
+            <div class="summary-box__payments" aria-label="Accepted payment methods">
+              <!-- American Express -->
+              <svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" aria-label="American Express">
+                <rect width="38" height="24" rx="4" fill="#2557D6" /><text x="5" y="16" fill="white" font-size="7"
+                  font-family="Arial" font-weight="bold">AMEX</text>
+              </svg>
+              <!-- Mastercard -->
+              <svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" aria-label="Mastercard">
+                <rect width="38" height="24" rx="4" fill="#f0f0f0" />
+                <circle cx="14" cy="12" r="7" fill="#EB001B" />
+                <circle cx="24" cy="12" r="7" fill="#F79E1B" />
+                <path d="M19 7.3a7 7 0 010 9.4A7 7 0 0119 7.3z" fill="#FF5F00" />
+              </svg>
+              <!-- PayPal -->
+              <svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" aria-label="PayPal">
+                <rect width="38" height="24" rx="4" fill="#f0f0f0" /><text x="6" y="16" fill="#003087" font-size="8"
+                  font-family="Arial" font-weight="bold">Pay</text><text x="18" y="16" fill="#009CDE" font-size="8"
+                  font-family="Arial" font-weight="bold">Pal</text>
+              </svg>
+              <!-- Visa -->
+              <svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" aria-label="Visa">
+                <rect width="38" height="24" rx="4" fill="#f0f0f0" /><text x="6" y="16" fill="#1A1F71" font-size="10"
+                  font-family="Arial" font-weight="bold" font-style="italic">VISA</text>
+              </svg>
+              <!-- Apple Pay -->
+              <svg class="payment-icon" viewBox="0 0 38 24" width="38" height="24" aria-label="Apple Pay">
+                <rect width="38" height="24" rx="4" fill="#000" /><text x="4" y="16" fill="white" font-size="7"
+                  font-family="Arial" font-weight="bold">Apple Pay</text>
+              </svg>
+            </div>
+          </div>
+        </aside>
+
+      </div>
+
+      <!-- ── Trust badges ── -->
+      <div class="trust-badges" aria-label="Trust and service badges">
+        <div class="trust-badge">
+          <div class="trust-badge__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <rect x="3" y="11" width="18" height="11" rx="2" stroke="currentColor" stroke-width="1.5" />
+              <path d="M7 11V7a5 5 0 0110 0v4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" />
+              <circle cx="12" cy="16" r="1" fill="currentColor" />
+            </svg>
+          </div>
+          <div class="trust-badge__text">
+            <p class="trust-badge__title">Secure payment</p>
+            <p class="trust-badge__sub">Have you ever finally just</p>
+          </div>
+        </div>
+        <div class="trust-badge">
+          <div class="trust-badge__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z" stroke="currentColor"
+                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <div class="trust-badge__text">
+            <p class="trust-badge__title">Customer support</p>
+            <p class="trust-badge__sub">Have you ever finally just</p>
+          </div>
+        </div>
+        <div class="trust-badge">
+          <div class="trust-badge__icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+              <rect x="1" y="3" width="15" height="13" rx="2" stroke="currentColor" stroke-width="1.5" />
+              <path d="M16 8h4l3 3v5h-7V8z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+                stroke-linejoin="round" />
+              <circle cx="5.5" cy="18.5" r="2.5" stroke="currentColor" stroke-width="1.5" />
+              <circle cx="18.5" cy="18.5" r="2.5" stroke="currentColor" stroke-width="1.5" />
+            </svg>
+          </div>
+          <div class="trust-badge__text">
+            <p class="trust-badge__title">Free delivery</p>
+            <p class="trust-badge__sub">Have you ever finally just</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Saved for Later -->
+      <section class="saved-section" id="savedSection" aria-label="Saved for later">
+        <h2 class="saved-section__title">Saved for later</h2>
+        <div class="saved-grid" id="savedGrid" aria-live="polite">
+          <!-- Rendered by JS -->
+        </div>
+      </section>
+
+      <!-- Promo Banner -->
+      <section class="promo-banner" aria-label="Promotional offer">
+        <div class="promo-banner__inner">
+          <div class="promo-banner__text">
+            <h2 class="promo-banner__title">Super discount on more than 100 USD</h2>
+            <p class="promo-banner__sub">Have you ever finally just write dummy info</p>
+          </div>
+          <a href="products.html" class="btn btn--orange">Shop now</a>
+        </div>
+      </section>
+
+    </div><!-- /.container -->
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer" role="contentinfo">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <img src="assets/logo/logo-white.svg" alt="Brand" width="90" height="28" class="footer__logo" />
+        <p class="footer__brand-desc">Best information about the company goes here but now lorem ipsum is</p>
+        <div class="footer__socials">
+          <a href="#" class="footer__social" aria-label="Facebook"><svg width="16" height="16" viewBox="0 0 24 24"
+              fill="currentColor">
+              <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z" />
+            </svg></a>
+          <a href="#" class="footer__social" aria-label="Twitter"><svg width="16" height="16" viewBox="0 0 24 24"
+              fill="currentColor">
+              <path
+                d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z" />
+            </svg></a>
+          <a href="#" class="footer__social" aria-label="LinkedIn"><svg width="16" height="16" viewBox="0 0 24 24"
+              fill="currentColor">
+              <path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z" />
+              <circle cx="4" cy="4" r="2" />
+            </svg></a>
+          <a href="#" class="footer__social" aria-label="Instagram"><svg width="16" height="16" viewBox="0 0 24 24"
+              fill="none" stroke="currentColor" stroke-width="2">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z" />
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5" />
+            </svg></a>
+          <a href="#" class="footer__social" aria-label="YouTube"><svg width="16" height="16" viewBox="0 0 24 24"
+              fill="currentColor">
+              <path
+                d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z" />
+              <polygon points="9.75,15.02 15.5,12 9.75,8.98 9.75,15.02" fill="white" />
+            </svg></a>
+        </div>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__col-title">About</h4>
+        <ul class="footer__links">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Find store</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Blogs</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__col-title">Partnership</h4>
+        <ul class="footer__links">
+          <li><a href="#">About Us</a></li>
+          <li><a href="#">Find store</a></li>
+          <li><a href="#">Categories</a></li>
+          <li><a href="#">Blogs</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__col-title">Information</h4>
+        <ul class="footer__links">
+          <li><a href="#">Help Center</a></li>
+          <li><a href="#">Money Refund</a></li>
+          <li><a href="#">Shipping</a></li>
+          <li><a href="#">Contact us</a></li>
+        </ul>
+      </div>
+      <div class="footer__col">
+        <h4 class="footer__col-title">For users</h4>
+        <ul class="footer__links">
+          <li><a href="#">Login</a></li>
+          <li><a href="#">Register</a></li>
+          <li><a href="#">Settings</a></li>
+          <li><a href="#">My Orders</a></li>
+        </ul>
+      </div>
+      <div class="footer__col footer__col--apps">
+        <h4 class="footer__col-title">Get app</h4>
+        <a href="#" class="app-badge"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z" />
+          </svg><span><small>Download on the</small><strong>App Store</strong></span></a>
+        <a href="#" class="app-badge"><svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path
+              d="M3.18 23.76c.3.17.64.24.99.18l12.64-7.3-2.75-2.75-10.88 9.87zm-1.13-1.04V1.28a1.26 1.26 0 01.57-1.06L13.95 12 2.62 23.78a1.24 1.24 0 01-.57-.06zm16.58-8.64l-2.42-2.42L18.64 12l-1.46-.84-2.42 2.42 2.75 2.75 2.12-1.25zM3.57.56l10.88 9.87L17.2 7.68 4.56.38C4.21.12 3.87.09 3.57.56z" />
+          </svg><span><small>Get it on</small><strong>Google Play</strong></span></a>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p class="footer__copy">© 2023 Ecommerce.</p>
+        <div class="footer__lang">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none">
+            <circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="1.5" />
+            <path d="M2 12h20M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"
+              stroke="currentColor" stroke-width="1.5" />
+          </svg>
+          <span>English</span>
+          <svg width="10" height="6" viewBox="0 0 10 6" fill="none">
+            <path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"
+              stroke-linejoin="round" />
+          </svg>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="cart.js"></script>
+</body>
+
+</html>
