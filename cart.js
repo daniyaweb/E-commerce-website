@@ -3,18 +3,18 @@
 
   //  CONSTANTS
 
-  var PRODUCTS_URL = 'products.json';
-  var LS_CART_KEY = 'cart';
-  var LS_SAVED_KEY = 'savedForLater';
-  var COUPON_CODE = 'SAVE60';
-  var COUPON_AMOUNT = 60.00;
-  var TAX_AMOUNT = 14.00;
-  var MAX_QTY = 99;
+  const PRODUCTS_URL = 'products.json';
+  const LS_CART_KEY = 'cart';
+  const LS_SAVED_KEY = 'savedForLater';
+  const COUPON_CODE = 'SAVE60';
+  const COUPON_AMOUNT = 60.00;
+  const TAX_AMOUNT = 14.00;
+  const MAX_QTY = 99;
 
 
-  var productCatalog = {};   // id -> product object from products.json
+  const productCatalog = {};   // id -> product object from products.json
 
-  var cartState = {
+  const cartState = {
     items: [],          // [{ id, quantity }]
     savedItems: [],          // [{ id }]
     coupon: null         // null | string (applied code)
@@ -31,8 +31,8 @@
 
   function loadCartFromStorage() {
     try {
-      var rawCart = localStorage.getItem(LS_CART_KEY);
-      var rawSaved = localStorage.getItem(LS_SAVED_KEY);
+      const rawCart = localStorage.getItem(LS_CART_KEY);
+      const rawSaved = localStorage.getItem(LS_SAVED_KEY);
 
 
 
@@ -58,7 +58,7 @@
 
   function calcSubtotal() {
     return cartState.items.reduce(function (sum, entry) {
-      var product = getProduct(entry.id);
+      const product = getProduct(entry.id);
       if (!product) return sum;
       return sum + product.price * entry.quantity;
 
@@ -91,7 +91,7 @@
     if (cartState.items.length > 0 || cartState.savedItems.length > 0) return;
 
     // Use real IDs that exist in products.json
-    var allIds = Object.keys(productCatalog).map(Number);
+    const allIds = Object.keys(productCatalog).map(Number);
     if (allIds.length === 0) return;
 
     // Add up to 3 cart items
@@ -110,10 +110,10 @@
   //  RENDER CART ITEMS
 
   function renderCartItems() {
-    var container = document.getElementById('cartItems');
-    var emptyEl = document.getElementById('cartEmpty');
-    var actionsEl = document.getElementById('cartActions');
-    var heading = document.getElementById('cartHeading');
+    const container = document.getElementById('cartItems');
+    const emptyEl = document.getElementById('cartEmpty');
+    const actionsEl = document.getElementById('cartActions');
+    const heading = document.getElementById('cartHeading');
 
     if (!container) return;
 
@@ -140,11 +140,11 @@
     if (emptyEl) emptyEl.hidden = true;
     if (actionsEl) actionsEl.style.display = '';
 
-    var html = '';
+    let html = '';
 
     cartState.items.forEach(function (entry) {
-      var product = getProduct(entry.id);
-      var lineTotal = product.price * entry.quantity;
+      const product = getProduct(entry.id);
+      const lineTotal = product.price * entry.quantity;
 
 
       html += '<article class="cart-item" data-id="' + entry.id + '">';
@@ -164,7 +164,7 @@
       }
 
       // Optional: condition / category as attributes
-      var attrParts = [];
+      const attrParts = [];
       if (product.condition) attrParts.push('Condition: ' + product.condition);
       if (product.category) attrParts.push('Category: ' + product.category);
       if (attrParts.length) {
@@ -197,14 +197,14 @@
   //  BIND CART ITEM EVENTS
 
   function bindCartItemEvents() {
-    var container = document.getElementById('cartItems');
+    const container = document.getElementById('cartItems');
     if (!container) return;
 
     container.addEventListener('click', function (e) {
-      var btn = e.target.closest('[data-action]');
+      const btn = e.target.closest('[data-action]');
       if (!btn) return;
-      var action = btn.getAttribute('data-action');
-      var id = parseInt(btn.getAttribute('data-id'), 10);
+      const action = btn.getAttribute('data-action');
+      const id = parseInt(btn.getAttribute('data-id'), 10);
 
       if (action === 'remove') removeItem(id);
       if (action === 'save') saveForLater(id);
@@ -216,9 +216,9 @@
   //  QUANTITY
 
   function changeQty(id, delta) {
-    var entry = cartState.items.find(function (i) { return i.id === id; });
+    const entry = cartState.items.find(function (i) { return i.id === id; });
     if (!entry) return;
-    var newQty = entry.quantity + delta;
+    let newQty = entry.quantity + delta;
     if (newQty < 1) newQty = 1;
     if (newQty > MAX_QTY) newQty = MAX_QTY;
     entry.quantity = newQty;
@@ -248,7 +248,7 @@
   //  SAVE FOR LATER
 
   function saveForLater(id) {
-    var idx = cartState.items.findIndex(function (i) { return i.id === id; });
+    const idx = cartState.items.findIndex(function (i) { return i.id === id; });
     if (idx === -1) return;
 
     // Move to saved (store only the id)
@@ -266,7 +266,7 @@
   //  MOVE BACK TO CART
 
   function moveToCart(id) {
-    var idx = cartState.savedItems.findIndex(function (i) { return i.id === id; });
+    const idx = cartState.savedItems.findIndex(function (i) { return i.id === id; });
     if (idx === -1) return;
 
     // Add back to cart with quantity 1
@@ -284,8 +284,8 @@
   //  RENDER SAVED ITEMS
 
   function renderSavedItems() {
-    var grid = document.getElementById('savedGrid');
-    var section = document.getElementById('savedSection');
+    const grid = document.getElementById('savedGrid');
+    const section = document.getElementById('savedSection');
     if (!grid) return;
 
     // Filter out saved entries whose product no longer exists
@@ -299,9 +299,9 @@
     }
     if (section) section.style.display = '';
 
-    var html = '';
+    let html = '';
     cartState.savedItems.forEach(function (entry) {
-      var product = getProduct(entry.id);
+      const product = getProduct(entry.id);
 
       html += '<article class="saved-card" data-id="' + entry.id + '">';
       html += '<div class="saved-card__img-wrap">';
@@ -330,7 +330,7 @@
       btn.addEventListener('click', function () {
 
 
-        var id = parseInt(btn.getAttribute('data-id'), 10);
+        const id = parseInt(btn.getAttribute('data-id'), 10);
         moveToCart(id);
       });
     });
@@ -339,14 +339,14 @@
   //  RENDER SUMMARY
 
   function renderSummary() {
-    var sub = calcSubtotal();
-    var discount = calcDiscount();
-    var total = calcTotal();
+    const sub = calcSubtotal();
+    const discount = calcDiscount();
+    const total = calcTotal();
 
-    var elSub = document.getElementById('summarySubtotal');
-    var elDisc = document.getElementById('summaryDiscount');
-    var elTax = document.getElementById('summaryTax');
-    var elTot = document.getElementById('summaryTotal');
+    const elSub = document.getElementById('summarySubtotal');
+    const elDisc = document.getElementById('summaryDiscount');
+    const elTax = document.getElementById('summaryTax');
+    const elTot = document.getElementById('summaryTotal');
 
     if (elSub) elSub.textContent = fmt(sub);
     if (elDisc) elDisc.textContent = '- ' + fmt(discount);
@@ -354,20 +354,20 @@
     if (elTot) elTot.textContent = fmt(total);
 
     // Show/hide discount row depending on active coupon
-    var discRow = elDisc ? elDisc.closest('.summary-box__row') : null;
+    const discRow = elDisc ? elDisc.closest('.summary-box__row') : null;
     if (discRow) discRow.style.display = discount > 0 ? '' : 'none';
   }
 
   //  COUPON
 
   function initCoupon() {
-    var applyBtn = document.getElementById('applyCouponBtn');
-    var input = document.getElementById('couponInput');
-    var msg = document.getElementById('couponMsg');
+    const applyBtn = document.getElementById('applyCouponBtn');
+    const input = document.getElementById('couponInput');
+    const msg = document.getElementById('couponMsg');
     if (!applyBtn || !input) return;
 
     applyBtn.addEventListener('click', function () {
-      var code = input.value.trim().toUpperCase();
+      const code = input.value.trim().toUpperCase();
       if (!code) return;
 
       if (code === COUPON_CODE) {
@@ -399,7 +399,7 @@
   //  REMOVE ALL BUTTON
 
   function initRemoveAll() {
-    var btn = document.getElementById('removeAllBtn');
+    const btn = document.getElementById('removeAllBtn');
     if (!btn) return;
     btn.addEventListener('click', function () {
       if (cartState.items.length === 0) return;
@@ -410,22 +410,22 @@
   //  SHOW LOAD ERROR
 
   function showLoadError() {
-    var container = document.getElementById('cartItems');
+    const container = document.getElementById('cartItems');
     if (container) {
       container.innerHTML = '<p style="padding:24px;color:#8b96a5;text-align:center;">Could not load product data. Please refresh the page.</p>';
       container.hidden = false;
     }
-    var emptyEl = document.getElementById('cartEmpty');
+    const emptyEl = document.getElementById('cartEmpty');
     if (emptyEl) emptyEl.hidden = true;
   }
 
   function renderRelatedProducts() {
-    var grid = document.getElementById('relatedGrid');
+    const grid = document.getElementById('relatedGrid');
     if (!grid) return;
 
-    var cartIds = cartState.items.map(function (i) { return i.id; });
+    const cartIds = cartState.items.map(function (i) { return i.id; });
 
-    var picks = Object.values(productCatalog)
+    const picks = Object.values(productCatalog)
       .filter(function (p) {
         return cartIds.indexOf(p.id) === -1;
       })
